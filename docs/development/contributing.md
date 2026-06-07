@@ -46,7 +46,7 @@ dependencies (pytest, ruff, respx, pytest-asyncio, pytest-cov).
 ### Verify Installation
 
 ```bash
-uv run jarvis --version   # Should print 0.1.0
+uv run jarvis --version   # Should print 0.1.1
 uv run jarvis --help      # Show all subcommands
 ```
 
@@ -386,9 +386,17 @@ class BenchmarkResult:
 
 ### Commit Messages
 
-- Use the imperative mood (e.g., "Add FAISS memory backend")
-- Keep the first line under 72 characters
-- Reference relevant issues or PRs
+We use [Conventional Commits](https://www.conventionalcommits.org/):
+
+```
+feat: add FAISS memory backend
+fix: handle empty tool responses in orchestrator
+docs: update engine discovery documentation
+test: add coverage for BM25 backend
+refactor: simplify agent base class helpers
+```
+
+Keep the first line under 72 characters. Reference relevant issues (e.g., `fixes #42`).
 
 ### What Makes a Good PR
 

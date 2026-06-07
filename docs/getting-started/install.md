@@ -41,7 +41,7 @@ About 3 minutes on a typical broadband connection. Type `jarvis` to start chatti
 | Foreground | `uv pip install -e .` (editable install) | venv |
 | Foreground | Install Ollama | system default |
 | Foreground | Start `ollama serve` | systemd-user / launchd / nohup |
-| Foreground | Pull `qwen3.5:2b` (~1.5 GB) | Ollama's model store |
+| Foreground | Pull `qwen3:0.6b` (~400 MB) | Ollama's model store |
 | Foreground | Write `config.toml` (auto-detected hardware + engine + model) | `~/.openjarvis/config.toml` |
 | Foreground | Symlink `jarvis` and `jarvis-uninstall` | `~/.local/bin/` |
 | Foreground | Add `~/.local/bin` to PATH if missing (with on-screen notice) | `~/.bashrc` or `~/.zshrc` |

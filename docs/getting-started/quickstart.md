@@ -247,8 +247,14 @@ Agents add multi-turn reasoning and tool-calling capabilities. The `orchestrator
 |-------|-------------|
 | `simple` | Single-turn, no tools. Sends the query directly to the model. |
 | `orchestrator` | Multi-turn tool-calling loop. Invokes tools iteratively until it has an answer. |
-| `custom` | Template for user-defined agent logic. |
-| `operative` | Task-oriented agent with structured planning and execution. |
+| `native_react` | ReAct (Thought-Action-Observation) loop with explicit reasoning traces. |
+| `native_openhands` | CodeAct — generates and executes Python code alongside tool calls. |
+| `rlm` | Recursive LM — decomposes long-context tasks via a persistent Python REPL. |
+| `openhands` | Wraps the real openhands-sdk for AI-driven software development. |
+| `claude_code` | Claude Agent SDK via Node.js subprocess (requires `ANTHROPIC_API_KEY`). |
+| `opencode` | [opencode](https://opencode.ai) coding agent on your local engine. |
+| `operative` | Persistent autonomous agent with state management across scheduled ticks. |
+| `monitor_operative` | Long-horizon agent with configurable memory and compression strategies. |
 
 ### Available Built-in Tools
 

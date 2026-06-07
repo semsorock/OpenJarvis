@@ -101,18 +101,20 @@ See the [Skills User Guide](https://open-jarvis.github.io/OpenJarvis/user-guide/
 
 ### Built-in Agents
 
-OpenJarvis ships with eight built-in agents across three execution modes (on-demand, scheduled, continuous):
+OpenJarvis ships with ten built-in agent types across three execution modes (on-demand, scheduled, continuous):
 
 | Agent | Type | What it does |
 |-------|------|-------------|
-| `morning_digest` | Scheduled | Daily briefing from email, calendar, health, news — with TTS audio |
-| `deep_research` | On-demand | Multi-hop research with citations across web and local docs |
-| `monitor_operative` | Continuous | Long-horizon monitoring with memory, compression, and retrieval |
+| `simple` | On-demand | Single-turn chat, no tools |
 | `orchestrator` | On-demand | Multi-turn reasoning with automatic tool selection |
 | `native_react` | On-demand | ReAct (Thought-Action-Observation) loop agent |
-| `operative` | Continuous | Persistent autonomous agent with state management |
 | `native_openhands` | On-demand | CodeAct — generates and executes Python code |
-| `simple` | On-demand | Single-turn chat, no tools |
+| `rlm` | On-demand | Recursive LM — decomposes long-context tasks via a persistent REPL |
+| `openhands` | On-demand | Wraps the real openhands-sdk for AI-driven software development |
+| `claude_code` | On-demand | Claude Agent SDK via Node.js subprocess |
+| `opencode` | On-demand | [opencode](https://opencode.ai) coding agent on your local engine |
+| `operative` | Continuous | Persistent autonomous agent with state management |
+| `monitor_operative` | Continuous | Long-horizon monitoring with memory, compression, and retrieval |
 
 See the [User Guide](https://open-jarvis.github.io/OpenJarvis/user-guide/morning-digest/) and [Tutorials](https://open-jarvis.github.io/OpenJarvis/tutorials/) for detailed setup instructions.
 

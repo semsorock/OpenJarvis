@@ -64,7 +64,7 @@ jarvis ask "What is the capital of France?"
 | `--json`                      | flag    | off        | Output raw JSON result instead of plain text           |
 | `--no-stream`                 | flag    | off        | Disable streaming (synchronous mode)                   |
 | `--no-context`                | flag    | off        | Disable memory context injection                       |
-| `-a`, `--agent AGENT`         | string  | none       | Agent to use (`simple`, `orchestrator`)                |
+| `-a`, `--agent AGENT`         | string  | none       | Agent to use (e.g. `simple`, `orchestrator`, `native_react`, `rlm`, `operative`) |
 | `--tools TOOLS`               | string  | none       | Comma-separated tool names to enable                   |
 
 ### Direct Mode vs Agent Mode
