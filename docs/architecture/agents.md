@@ -557,7 +557,8 @@ To list all registered agents:
 from openjarvis.core.registry import AgentRegistry
 
 print(AgentRegistry.keys())
-# ("simple", "orchestrator", "native_react", "react", "native_openhands", "rlm", "openhands")
+# ("simple", "orchestrator", "native_react", "react", "native_openhands",
+#  "rlm", "openhands", "claude_code", "opencode", "operative", "monitor_operative")
 ```
 
 To instantiate an agent by key:

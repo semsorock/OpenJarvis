@@ -636,9 +636,11 @@ graph TD
     B -->|Yes| D{GPU vendor?}
     D -->|Apple| E[ollama]
     D -->|NVIDIA| F{Datacenter GPU?}
-    D -->|AMD| G[vllm]
+    D -->|AMD| G{Datacenter card?<br/>MI300, MI325,<br/>MI350, MI355}
     F -->|Yes: A100, H100, H200, L40, A10, A30| H[vllm]
     F -->|No: consumer GPU| I[ollama]
+    G -->|Yes| J[vllm]
+    G -->|No: consumer GPU| K[lemonade]
 ```
 
 | Hardware | Recommended Engine | Reason |
@@ -647,7 +649,8 @@ graph TD
 | Apple Silicon | `ollama` | Native Metal acceleration, easy model management |
 | NVIDIA consumer GPU (RTX 3090, 4090, etc.) | `ollama` | Simple setup, good performance for single-user |
 | NVIDIA datacenter GPU (A100, H100, H200, L40, A10, A30) | `vllm` | High-throughput batched serving, continuous batching |
-| AMD GPU | `vllm` | ROCm support via vLLM |
+| AMD datacenter GPU (MI300, MI325, MI350, MI355) | `vllm` | ROCm support via vLLM |
+| AMD consumer GPU (RDNA) / Ryzen AI NPU | `lemonade` | Optimized for AMD consumer GPUs and Ryzen AI NPUs |
 
 ---
 
